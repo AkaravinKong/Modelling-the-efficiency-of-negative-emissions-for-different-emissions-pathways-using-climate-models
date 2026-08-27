@@ -31,8 +31,7 @@ params/       the 100 AR6 parameter-set identifiers and values used by the ensem
 | | `Default_present.ipynb` | best-estimate figures (13 sections, Figures 1–19 and the appendix C/E set) |
 | | `monte_present.ipynb` | ensemble figures (7 sections) |
 
-Notebook outputs have been stripped so the repository stays small and diffs stay readable.
-Run the cells to regenerate them.
+The analysis/ notebooks are stored with their outputs, so every figure and printed table behind the paper can be read here without running anything. The run/ notebooks are stored as code only; they were executed on Colab against a cache that is not distributed.
 
 ---
 
